@@ -1,0 +1,152 @@
+/* StAuth10244: I Ruby Omokafe, [YOUR STUDENT ID] certify that this material is my original work. No other person's work has been used without due acknowledgement. I have not made my work available to anyone else. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+  font-size: 3rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: white;
+  color: #667eea;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.game-area {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Card Deck Styling */
+.card-deck {
+  width: 120px;
+  height: 160px;
+  background: linear-gradient(145deg, #2c3e50, #34495e);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.card-deck:hover {
+  transform: scale(1.05);
+}
+
+.card-deck.no-cards {
+  cursor: default;
+  background: linear-gradient(145deg, #95a5a6, #7f8c8d);
+}
+
+.card-deck.no-cards:hover {
+  transform: none;
+}
+
+.deck-text {
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-align: center;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* Hand of Cards */
+.hand {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  flex: 1;
+}
+
+/* Individual Card Styling */
+.card {
+  width: 100px;
+  height: 140px;
+  background: white;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+
+
+.card.picked {
+  border: 4px solid #f39c12;
+  box-shadow: 0 0 20px rgba(243, 156, 18, 0.6);
+}
+
+.card-value {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: left;
+}
+
+.card-suit {
+  font-size: 3rem;
+  text-align: center;
+}
+
+.deck-count {
+  text-align: center;
+  margin-top: 30px;
+  color: white;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
