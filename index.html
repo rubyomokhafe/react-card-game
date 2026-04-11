@@ -153,7 +153,46 @@
         setHand([...hand, { suit: randomSuit, value: randomValue, id: Math.random() }]);
       };
 
-
+       return (
+        <div className="app">
+          <h1>Card Game</h1>
+          
+          <div className="controls">
+            <button onClick={() => dealCards(5)} className="btn">Deal 5</button>
+            <button onClick={() => dealCards(7)} className="btn">Deal 7</button>
+            <button onClick={reset} className="btn">Reset</button>
+            <button onClick={toss} className="btn">Toss</button>
+            <button onClick={wildcard} className="btn">Wildcard</button>
+            <button onClick={regroup} className="btn">Regroup</button>
+          </div>
+          
+          <div className="game-area">
+            {deck.length === 0 ? (
+              <div className="card-deck no-cards">
+                <div className="deck-text">No Cards<br/>Remaining</div>
+              </div>
+            ) : (
+              <Card isInDeck={true} onClick={drawCard} />
+            )}
+            
+            <div className="hand">
+              {hand.map((card, index) => (
+                <Card
+                  key={card.id}
+                  suit={card.suit}
+                  value={card.value}
+                  isPicked={pickedCardIndex === index}
+                  onClick={() => handleCardClick(index)}
+                />
+              ))}
+            </div>
+          </div>
+          
+          <div className="deck-count">
+            Cards in deck: {deck.length}
+          </div>
+        </div>
+      );
 
       
     }
