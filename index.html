@@ -118,7 +118,7 @@
           const newHand = [...hand];
           [newHand[pickedCardIndex], newHand[index]] = [newHand[index], newHand[pickedCardIndex]];
           setHand(newHand);
-          
+          setPickedCardIndex(null); //Fixed the issue of picked card not being unpicked after swap
         }
       };
 
