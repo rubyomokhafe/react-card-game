@@ -68,6 +68,17 @@
       const [hand, setHand] = useState([]);
       const [pickedCardIndex, setPickedCardIndex] = useState(null);
       
+      // Draw a random card from deck
+      const drawCard = () => {
+        if (deck.length === 0) return;
+        
+        const randomIndex = Math.floor(Math.random() * deck.length);
+        const drawnCard = deck[randomIndex];
+        
+        setHand([...hand, drawnCard]);
+        setDeck(deck.filter((_, i) => i !== randomIndex));
+      };
+
       
     }
     
