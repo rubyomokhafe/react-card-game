@@ -79,6 +79,25 @@
         setDeck(deck.filter((_, i) => i !== randomIndex));
       };
 
+      // Deal specific number of cards
+      const dealCards = (num) => {
+        if (deck.length < num) return;
+        
+        const newDeck = [...deck];
+        const newHand = [];
+        
+        for (let i = 0; i < num; i++) {
+          const randomIndex = Math.floor(Math.random() * newDeck.length);
+          newHand.push(newDeck[randomIndex]);
+          newDeck.splice(randomIndex, 1);
+        }
+        
+        setDeck(newDeck);
+        setHand(newHand);
+        setPickedCardIndex(null);
+      };
+
+
       
     }
     
