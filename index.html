@@ -104,6 +104,25 @@
         setPickedCardIndex(null);
       };
 
+      
+      // Handle card click - pick or swap
+      const handleCardClick = (index) => {
+        if (pickedCardIndex === null) {
+          // Pick this card
+          setPickedCardIndex(index);
+        } else if (pickedCardIndex === index) {
+          // Unpick this card
+          setPickedCardIndex(null);
+        } else {
+          // Swap cards
+          const newHand = [...hand];
+          [newHand[pickedCardIndex], newHand[index]] = [newHand[index], newHand[pickedCardIndex]];
+          setHand(newHand);
+          
+        }
+      };
+
+
 
       
     }
