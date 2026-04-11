@@ -97,6 +97,13 @@
         setPickedCardIndex(null);
       };
 
+      // Reset - return all cards to deck
+      const reset = () => {
+        setDeck(createDeck());
+        setHand([]);
+        setPickedCardIndex(null);
+      };
+
 
       
     }
