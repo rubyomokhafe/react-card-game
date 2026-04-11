@@ -122,6 +122,13 @@
         }
       };
 
+      // Toss picked card
+      const toss = () => {
+        if (pickedCardIndex === null) return;
+        
+        setHand(hand.filter((_, i) => i !== pickedCardIndex));
+        setPickedCardIndex(null);
+      };
 
 
       
